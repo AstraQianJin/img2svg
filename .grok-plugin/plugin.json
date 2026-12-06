@@ -1,0 +1,18 @@
+{
+  "name": "img2svg",
+  "version": "0.1.0",
+  "description": "Convert raster images (PNG, JPG, WebP) to clean, lightweight SVG vectors — as a CLI, a Python library, and an MCP tool for Grok Build.",
+  "author": {
+    "name": "Astra Jhin",
+    "url": "https://x.com/JhinJP27"
+  },
+  "license": "MIT",
+  "keywords": [
+    "svg",
+    "vectorize",
+    "image-to-svg",
+    "vtracer",
+    "mcp",
+    "grok-build"
+  ]
+}
